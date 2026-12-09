@@ -1,0 +1,75 @@
+state -> WARMUP
+MQTT connected
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766000000-1 (8633 bytes, breath_ok=1)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766000600-2 (8636 bytes, breath_ok=1)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766001200-3 (8631 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766001800-4 (8631 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766002400-5 (8636 bytes, breath_ok=1)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766003000-6 (8631 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766003600-7 (8631 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766004200-8 (8631 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766004800-9 (8629 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766005400-10 (8634 bytes, breath_ok=1)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766006000-11 (8630 bytes, breath_ok=0)
+state -> PURGE
+state -> READY
+state -> BASELINE
+state -> PROMPT
+state -> MEASURE
+published run enose01-1766006600-12 (8632 bytes, breath_ok=0)
+state -> PURGE
